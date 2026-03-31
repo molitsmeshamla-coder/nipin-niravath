@@ -1,0 +1,293 @@
+.carousel-caption{
+    font-weight: normal;
+    font-size: 20px;
+    justify-content: center;
+    transform: translateY(-50%);             
+       position: absolute;
+       top: 50%;
+       padding-left: 30px;
+       z-index: 1;
+   /* opacity: 0;
+    transition: opacity 1s ease-in-out; */
+      }
+ .zoom-out {
+  
+      overflow: hidden; 
+    }
+
+    .zoom-out img {
+
+      transform: scale(1.3);              /* start slightly zoomed in */
+      transition: transform 0.5s ease;    /* smooth animation */
+    }
+
+    .zoom-out:hover img {
+      transform: scale(1.1);                /* zoom out on hover */
+    }
+    .bi {
+      position: top-end;
+      color: green;
+    }
+    .Footer{
+      font-weight: lighter;
+      font-size: 20px;
+    width:auto;
+    height:200px;
+    background-color:black;
+     text-align: center;
+     color:white; 
+    }
+td{
+  padding-top: 50px;
+  padding-left: 50px;
+  height: 100px;
+  width: 350px;
+}
+    .carousel-caption1{
+      background-color: orange;
+    }
+    .col-lg-3{
+      width: 300px;
+      height: 200px;
+      justify-content: center;
+    }
+    .bi {
+      position: top-end;
+      color: green;
+    }
+    #envelope{
+      color: white;
+    }
+    a{
+      text-decoration: none;
+    }
+    .bookNow {
+    border-radius: 5px;
+    background: #161616;
+    font-family: 'Quicksand', sans-serif;
+    position: fixed;
+    top: 54px;
+    right: 130px;
+    color: #fff;
+    font-weight: 600;
+    z-index: 11111111111111;
+    padding: 7px 10px ;
+}
+.whatsapp{
+
+    position: fixed;
+    top: 54px;
+    right: 240px;
+    color: #fff;
+    font-weight: 600;
+    z-index: 11111111111111;
+    padding: 7px 10px;
+}
+.menu{
+   border-radius: 5px;
+    font-family: 'Quicksand', sans-serif;
+    position: fixed;
+    top: 54px;
+    right: 20px;
+    color: #fff;
+    font-weight: 600;
+    z-index: 11111111111111;
+    padding: 7px 10px ;
+}
+.col-md-10{
+  font-weight: bold;
+  font-size: 24px;
+  color: #5c6873;
+    font-family: "Roboto Condensed", sans-serif;
+   /* position; position want to give */
+}
+.row flex_colum{
+background-color: white;
+}
+.Para1
+{
+  text-align:center ;
+   color:#fff ; 
+  font-family : 'Quicksand', sans-serif;
+   padding: 0px 10px;
+}
+#image{
+  background-color: #36185f;
+  color: white;
+}
+#fortis{
+  width:700px;
+  /*align-content: right;*/
+  /*text-align: right;*/
+  justify-content: center;
+  background-color: white;
+  padding: 20px 20px 20px 20px;
+   clip-path: polygon(25% 0, 100% 0, 100% 100%, 0 100%);
+
+  
+}
+#mind{
+ background-image: url("images/newbg-1.jpg");
+  background-repeat: no-repeat;
+ background-position: center;
+ background-size: cover;
+ background-attachment:fixed ;
+  width: 100%;
+  height: 900px;
+  
+}
+#mentalism{
+  background-color:#333 ;
+  color: white;
+ clip-path: polygon(0 0, 75% 0, 100% 100%, 0 100%);
+}
+.c-content-img{
+  position: absolute top start;
+  align-content: center;
+  justify-content: center;
+  align-items: center;
+  justify-items: center;
+}
+#cryptic{
+  background-image: url("images/newbg-2.jpg");
+  background-repeat: no-repeat;
+ background-position: left center;
+ background-size: contain;
+ background-attachment:fixed ;
+  width: 100%;
+  height: 900px;
+float:right;
+}
+#crypt:hover{
+  /* transform: translate(8px, 8px);*/
+    transform: scale(1.1);
+}
+#fort:hover{
+   transform: translate(32px, 16px);
+}
+
+#forties{
+ background-image: url("images/bg-54.jpg");
+ background-repeat: no-repeat;
+ background-position: right center;
+ background-size: contain;
+ background-attachment:fixed ;
+  width: 100%;
+  height: 900px;
+  float: right;
+  
+}
+#Show{
+  padding-top: 25px;
+  padding-bottom: 25px;
+  width:100%;
+  height: 50%;
+  background-color:#333;
+}
+.block-text {
+  
+  border:1px solid white ;
+  border-radius: 7px;
+  width: 335px;
+  height: auto;
+  background-color: white;
+  font-size: small;
+  font-weight: lighter;
+}
+
+p{
+  padding-top: 20px;
+}
+a{
+  color: orange;
+}
+.person-text {
+  padding-top: 20px;
+}
+#youtube1{
+  height: 100px;
+  padding-top: 20px;
+  padding-bottom: 20px;
+  padding-right: 200px;
+}
+ul{
+  list-style-type: square;
+}
+.btn{
+  margin-left: 250px;
+color: #f68b00;
+    background: 0;
+    border-color: #f68b00;
+    border: 2px #f68b00 solid;
+    size: 100px;
+}
+.btn:hover{
+  background-color: #f68b00;
+  color:#161616
+}
+.c-margin-b-30{
+
+font-size: small;
+justify-content: center;
+padding: 30px 50px 30px 50px;
+}
+.img-responsive{
+      transform: translateZ(0);
+}
+.img-circle {
+    border-radius: 50%;
+  }
+    img{
+          vertical-align: middle;
+          border: 0;
+    }
+    .hvr-rotate animation {
+          transform: translateZ(0);
+     transition-duration: 0.3s;
+    transition-property: transform;
+    }
+    .offcanvas-body{
+      color: white;
+      background-color: #333;
+      line-height: 4px;
+    }
+    .img-responsive forts-home hvr-buzz{
+        transform: translateZ(0);}
+    #end{
+      background-color: #333;
+      color: #fff;
+      text-align: center;
+    }
+    .diagonal{
+        clip-path: polygon(25% 0, 100% 0, 100% 100%, 0 100%);
+    }
+    .diagonal1{
+       clip-path: polygon(0 0, 75% 0, 100% 100%, 0 100%);
+    }
+    .img-responsive forts-home hvr-buzz:hover
+    {
+       transition: transform .2s,.2s;
+    }
+    .hvr-rotate:hover{ transform: rotateX('45');}
+    body{
+      margin: 0px;
+    }
+
+    /*.socicon-btn {
+    background: #f68b00;
+    position: relative;
+    display: inline-block;
+    font-family: 'socicon';
+    font-style: normal;
+    font-weight: normal;
+    line-height: 1;
+    -webkit-font-smoothing: antialiased;
+    text-align: center;
+    width: 44px;
+    height: 44px;
+    padding-top: 11px;
+    font-size: 24px;
+    margin-right: 10px;
+    color: #000;
+    transition: background, color .3s;
+}*/

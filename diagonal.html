@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+ <meta charset="utf-8" />
+ <meta name="viewport" content="width=device-width,initial-scale=1" />
+ <title>Diagonal Split Example</title>
+ <!-- Bootstrap CSS -->
+ <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.
+min.css" rel="stylesheet">
+ <style>
+ /* page background and overall padding */
+ body { background:#3a3a3a; color:#fff; font-family: "Helvetica Neue", Arial,
+sans-serif; }
+ .hero {
+ min-height: 80vh;
+ position: relative;
+ overflow: hidden;
+ display: flex;
+ align-items: center;
+ }
+ /* left panel (content) */
+ .hero .left {
+ z-index: 3;
+website works 1
+ padding: 4rem 3rem;
+ max-width: 650px;
+ }
+ .avatar {
+ width: 200px;
+ height: 200px;
+ border-radius: 50%;
+ overflow: hidden;
+ border: 6px solid rgba(255,255,255,0.08);
+ box-shadow: 0 6px 20px rgba(0,0,0,0.6);
+ margin-bottom: 1.5rem;
+ background: #222;
+ }
+ .avatar img { width:100%; height:100%; object-fit:cover; display:block; }
+ h1 { font-weight: 300; font-size: 3rem; margin-bottom: 1rem; color:#f2f2f2; }
+ p.lead { color: #dcdcdc; line-height:1.6; }
+ .btn-outline-gold {
+ border:2px solid #e08a21;
+ color:#e08a21;
+ background: transparent;
+ padding: .6rem 1.2rem;
+ font-weight:600;
+ margin-top:1.8rem;
+ }
+ .btn-outline-gold:hover { background:#e08a21; color:#222; }
+ /* right panel as diagonal image using clip-path */
+ .diagonal {
+ position: absolute;
+ top: 0;
+ right: 0;
+ bottom: 0;
+ width: 55%;
+website works 2
+ z-index: 1;
+ background-size: cover;
+ background-position: center;
+ /* diagonal shape */
+ clip-path: polygon(25% 0, 100% 0, 100% 100%, 0 100%);
+ filter: saturate(1.05);
+ }
+ /* subtle dark overlay on image */
+ .diagonal::after {
+ content: "";
+ position: absolute;
+ inset: 0;
+ background: linear-gradient(180deg, rgba(0,0,0,0.15), rgba(0,0,0,0.45));
+ pointer-events: none;
+ }
+ /* responsive tweaks */
+ @media (max-width: 992px) {
+ .diagonal { width: 60%; clip-path: polygon(35% 0, 100% 0, 100% 100%, 0
+100%); }
+ h1 { font-size: 2.2rem; }
+ .avatar { width:140px; height:140px; }
+ }
+ @media (max-width: 700px) {
+ .hero { min-height: 100vh; }
+ .diagonal { display:none; } /* hide diagonal on small screens for better rea
+ding */
+ .left { padding: 2.5rem; }
+ }
+ </style>
+</head>
+<body>
+ <section class="hero">
+ <div class="container">
+
+ <div class="row">
+ <div class="col-lg-7">
+ <div class="left">
+ <div class="avatar">
+ <!-- replace src with your profile image -->
+ <img src="images/nipin.jpg" alt="profile">
+ </div>
+ <h1>Mind Reading &<br> Mentalism</h1>
+ <p class="lead">
+ Mind reading show is a refined magic art form to suit the intellectual a
+udience in this modern world.
+ The mentalist takes the audience on a tour outside reality — creating
+a sense of wonder and mystery.
+ </p>
+ <button class="btn btn-outline-gold">MORE</button>
+ </div>
+ </div>
+ </div>
+ </div>
+ <!-- Right diagonal image panel: change the url(...) to your image -->
+ <div class="diagonal" style="background-image: url('right-image.jpg');"></
+div>
+ </section>
+ <!-- Bootstrap JS (optional) -->
+ <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.b
+undle.min.js"></script>
+</body>
+</html>
